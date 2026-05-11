@@ -506,6 +506,11 @@
       grid-template-columns: repeat(7, 1fr);
     }
 
+    .days {
+      gap: 8px;
+      padding: 10px;
+    }
+
     .weekdays div {
       text-align: center;
       padding: 14px 8px;
@@ -517,8 +522,8 @@
     .day {
       min-height: 118px;
       padding: 10px;
-      border-right: 1px solid rgba(255,255,255,0.08);
-      border-bottom: 1px solid rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
       background: rgba(255,255,255,0.035);
       cursor: pointer;
       transition: background 0.2s ease, transform 0.2s ease;
@@ -1561,3 +1566,4 @@
   </script>
 </body>
 </html>
+
